@@ -40,6 +40,7 @@ void Scene::Tick(float deltaTime)
         
         while (accumulatedPhysicsDeltaTime >= physicsDeltaTime)
         {
+            PhysicsTick();
             objects.PhysicsTick(physicsDeltaTime);
             accumulatedPhysicsDeltaTime -= physicsDeltaTime;
         }

@@ -100,6 +100,8 @@ public:
     float physicsDeltaTime{1.0f / 1000.0f};
 
 protected:
+    virtual void PhysicsTick() {}
+    
     ObjectContainer<SceneObject> objects;
 
 private:

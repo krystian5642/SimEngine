@@ -15,13 +15,15 @@
 
 App::App()
 {
-    SceneManager::SetDefaultScene(SceneNames::RigidBodyTShape);
+    SceneManager::SetDefaultScene(SceneNames::BeadOnPivotingWire);
     
     REGISTER_SCENE(RigidBodyTest);
     REGISTER_SCENE(GravityAndPlanets);
     REGISTER_SCENE(SpringPendulum);
     REGISTER_SCENE(CoupledSprings);
     REGISTER_SCENE(RigidBodyTShape);
+    REGISTER_SCENE(PlanetAndMoon);
+    REGISTER_SCENE(BeadOnPivotingWire);
 }
 
 void App::Run()
